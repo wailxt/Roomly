@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roomly | Book a Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">Roomly<span>.</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="bookings.html">My Bookings</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="booking-area page-content" id="booking">
+      <div class="booking-copy">
+        <p class="small-title">BOOK A ROOM</p>
+        <h1>A space for your projects.</h1>
+        <p>Choose a room and select a time slot.</p>
+        <div id="selected-room-preview" class="selected-room" hidden aria-live="polite">
+          <img id="selected-room-image" src="" alt="">
+          <div>
+            <p id="selected-room-type" class="small-title"></p>
+            <h2 id="selected-room-name"></h2>
+            <p id="selected-room-info" class="room-info"></p>
+          </div>
+        </div>
+        <section class="blocked-times" aria-live="polite">
+          <h2>Blocked Times</h2>
+          <p id="blocked-times-empty">Select a room to see its blocked times.</p>
+          <ul id="blocked-times-list"></ul>
+        </section>
+      </div>
+      <form id="booking-form">
+        <label>Full name<input id="name" type="text" required placeholder="Your name"></label>
+        <label>Choose a room<select id="room-choice" required><option value="">Select a room</option></select></label>
+        <div class="form-row">
+          <label>Date<input id="date" type="date" required></label>
+          <label>Time<input id="time" type="time" required></label>
+        </div>
+        <label>Duration (hours)<input id="duration" type="number" min="1" max="4" step="1" value="1" required></label>
+        <button class="button" type="submit">Confirm Booking</button>
+        <p id="message" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

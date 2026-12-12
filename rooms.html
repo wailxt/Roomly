@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roomly | Our Rooms</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">Roomly<span>.</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="bookings.html">My Bookings</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section page-content" id="rooms">
+      <div class="section-title rooms-title">
+        <div><p class="small-title">DISCOVER</p><h1>Our Rooms</h1></div>
+        <label class="room-filter">Filter by type
+          <select id="type-filter">
+            <option value="all">All types</option>
+            <option value="Class">Class</option>
+            <option value="Lecture Hall">Lecture Hall</option>
+            <option value="Library">Library</option>
+            <option value="Workshop">Workshop</option>
+            <option value="Meeting Room">Meeting Room</option>
+            <option value="Lab">Lab</option>
+          </select>
+        </label>
+      </div>
+      <div class="rooms" id="room-list"></div>
+      <p id="no-rooms" class="notice" hidden>No rooms match this type.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

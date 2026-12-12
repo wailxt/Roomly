@@ -3,66 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Roomly | Book a Room</title>
+  <title>Roomly | Find a Room</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home-page">
   <header class="header">
-    <a class="logo" href="#home">Roomly<span>.</span></a>
+    <a class="logo" href="index.html">Roomly<span>.</span></a>
     <nav>
-      <a href="#home">Home</a>
-      <a href="#rooms">Rooms</a>
-      <a href="#booking">Book a Room</a>
-      <a href="#my-bookings">My Bookings</a>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="bookings.html">My Bookings</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="home">
-      <p class="small-title">YOUR WORKSPACE</p>
-      <h1>Find the room<br>that works for you.</h1>
-      <p>Comfortable spaces to work, study, and share your ideas.</p>
-      <a class="button" href="#rooms">Browse Rooms</a>
-    </section>
-
-    <section class="section" id="rooms">
-      <div class="section-title">
-        <div><p class="small-title">DISCOVER</p><h2>Our Rooms</h2></div>
-        <label>Minimum capacity
-          <select id="capacity-filter">
-            <option value="0">All rooms</option>
-            <option value="4">4 people</option>
-            <option value="8">8 people</option>
-            <option value="12">12 people</option>
-          </select>
-        </label>
-      </div>
-      <div class="rooms" id="room-list"></div>
-      <p id="no-rooms" class="notice" hidden>No rooms found.</p>
-    </section>
-
-    <section class="booking-area" id="booking">
-      <div class="booking-copy"><p class="small-title">BOOK A ROOM</p><h2>A space for your projects.</h2><p>Choose a room and select a time slot.</p></div>
-      <form id="booking-form">
-        <label>Full name<input id="name" type="text" required placeholder="Your name"></label>
-        <label>Choose a room<select id="room-choice" required><option value="">Select a room</option></select></label>
-        <div class="form-row">
-          <label>Date<input id="date" type="date" required></label>
-          <label>Time<input id="time" type="time" required></label>
+      <div class="hero-copy">
+        <p class="small-title">ROOMLY · SIMPLE ROOM BOOKING</p>
+        <h1>Find your<span class="hero-break"><br></span> room.</h1>
+        <p>Comfortable spaces for meetings, studying, and bringing ideas to life.</p>
+        <div class="hero-actions">
+          <a class="button" href="rooms.html">Explore Rooms</a>
         </div>
-        <button class="button" type="submit">Confirm Booking</button>
-        <p id="message" class="message" aria-live="polite"></p>
-      </form>
-    </section>
-
-    <section class="section" id="my-bookings">
-      <div class="section-title"><div><p class="small-title">YOUR SCHEDULE</p><h2>My Bookings</h2></div><span id="reservation-count" class="count">0 bookings</span></div>
-      <div id="reservation-list" class="reservation-list"></div>
-      <p id="no-reservations" class="notice">No bookings yet.</p>
+        <p class="hero-note">Choose a room. Pick a time. You're all set.</p>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-image" src="assets/estt-campus.jpg" alt="The entrance to the ESTT campus">
+      </div>
     </section>
   </main>
 
-  <footer>Roomly <span>·</span> Find your space.</footer>
   <script src="script.js"></script>
 </body>
 </html>
